@@ -1,0 +1,9 @@
+runs/
+results/film/
+engine/mpm
+engine/mpm.new
+__pycache__/
+*.log
+batch*.sh
+pilot_sum.py
+preview.py

@@ -1,0 +1,575 @@
+{
+ "episode": "EP09",
+ "generated": "2026-11-23T04:24:44",
+ "commit": "4b8ba09",
+ "placeholders": {
+  "N_PART": {
+   "value": 184499,
+   "source": "runs/base_s1/config.json n"
+  },
+  "N_WATER": {
+   "value": 147620,
+   "source": "config n_water"
+  },
+  "N_SLIDE": {
+   "value": 36879,
+   "source": "config n_slide"
+  },
+  "DX": {
+   "value": 2.0,
+   "source": "BASE dx (m)"
+  },
+  "DT_MS": {
+   "value": 1.333,
+   "source": "config dt"
+  },
+  "SLIDE_AREA": {
+   "value": 36879,
+   "source": "particles x volume (m2 per m width)"
+  },
+  "SLIDE_MASS_T": {
+   "value": 99573,
+   "source": "area x rho_s (2.7 t/m3)"
+  },
+  "V_IMPACT": {
+   "value": 110.2,
+   "source": "mean slide speed when its front reaches the shoreline (m/s)"
+  },
+  "RUNUP_DEF_M": {
+   "value": 2.0,
+   "source": "run-up = highest point of the far slope with a water layer >= 2 m (host.m)"
+  },
+  "BASE_RUNUP": {
+   "value": 436,
+   "source": "base_s1 runup (m)"
+  },
+  "BASE_RUNUP_MIN": {
+   "value": 410,
+   "source": "base seeds 1-3"
+  },
+  "BASE_RUNUP_MAX": {
+   "value": 486,
+   "source": "base seeds 1-3"
+  },
+  "BASE_RUNUP_MEAN": {
+   "value": 444,
+   "source": "base seeds 1-3"
+  },
+  "BASE_RUNUP_6M": {
+   "value": 419,
+   "source": "base_s1, 6 m layer"
+  },
+  "BASE_SPRAY": {
+   "value": 440,
+   "source": "base_s1 highest spray particle near the slope"
+  },
+  "T_RUNUP": {
+   "value": 30.9,
+   "source": "base_s1 time of max run-up after impact (s)"
+  },
+  "BASE_A885": {
+   "value": 152,
+   "source": "mean of seeds: max surface at x = 885 m (m)"
+  },
+  "BASE_A885_MIN": {
+   "value": 148,
+   "source": "seeds"
+  },
+  "BASE_A885_MAX": {
+   "value": 156,
+   "source": "seeds"
+  },
+  "T885": {
+   "value": 11.7,
+   "source": "base_s1 time of max at 885 m (s)"
+  },
+  "RATIO": {
+   "value": 2.9,
+   "source": "run-up mean / amplitude mean"
+  },
+  "LAB_RATIO": {
+   "value": 3.5,
+   "source": "Fritz 2001: 526 / 152 [F2.15, F2.12]"
+  },
+  "OVER_LAB_PCT": {
+   "value": -16,
+   "source": "base mean vs lab 526 m"
+  },
+  "GRID4_RUNUP": {
+   "value": 322,
+   "source": "runs/conv_dx4"
+  },
+  "GRID4_A885": {
+   "value": 122,
+   "source": "runs/conv_dx4"
+  },
+  "GRID1_RUNUP": {
+   "value": 793,
+   "source": "runs/conv_dx1"
+  },
+  "GRID1_A885": {
+   "value": 143,
+   "source": "runs/conv_dx1"
+  },
+  "C500_RUNUP": {
+   "value": 393,
+   "source": "runs/conv_c500"
+  },
+  "C500_A885": {
+   "value": 150,
+   "source": "runs/conv_c500"
+  },
+  "C1000_RUNUP": {
+   "value": 345,
+   "source": "runs/conv_c1000"
+  },
+  "C1000_A885": {
+   "value": 152,
+   "source": "runs/conv_c1000"
+  },
+  "DRAG0_RUNUP": {
+   "value": 475,
+   "source": "runs/conv_drag0"
+  },
+  "DRAG0_A885": {
+   "value": 162,
+   "source": "runs/conv_drag0"
+  },
+  "DRAG002_RUNUP": {
+   "value": 450,
+   "source": "runs/conv_drag002"
+  },
+  "DRAG002_A885": {
+   "value": 152,
+   "source": "runs/conv_drag002"
+  },
+  "DRAG02_RUNUP": {
+   "value": 385,
+   "source": "runs/conv_drag02"
+  },
+  "DRAG02_A885": {
+   "value": 148,
+   "source": "runs/conv_drag02"
+  },
+  "RECT_RUNUP": {
+   "value": 668,
+   "source": "runs/conv_rect"
+  },
+  "RECT_A885": {
+   "value": 272,
+   "source": "runs/conv_rect"
+  },
+  "SMAG_RUNUP": {
+   "value": 388,
+   "source": "runs/conv_smag"
+  },
+  "SMAG_A885": {
+   "value": 158,
+   "source": "runs/conv_smag"
+  },
+  "SMAG1_RUNUP": {
+   "value": 735,
+   "source": "runs/conv_smag_dx1"
+  },
+  "SMAG1_A885": {
+   "value": 141,
+   "source": "runs/conv_smag_dx1"
+  },
+  "MANN_RUNUP": {
+   "value": 379,
+   "source": "runs/conv_manning"
+  },
+  "MANN_A885": {
+   "value": 152,
+   "source": "runs/conv_manning"
+  },
+  "MANN1_RUNUP": {
+   "value": 928,
+   "source": "runs/conv_manning_dx1"
+  },
+  "MANN1_A885": {
+   "value": 187,
+   "source": "runs/conv_manning_dx1"
+  },
+  "DIAL_VOL_0p25": {
+   "value": 215,
+   "source": "mean of 3 seeds"
+  },
+  "DIAL_VOL_0p25_MIN": {
+   "value": 212,
+   "source": "seeds"
+  },
+  "DIAL_VOL_0p25_MAX": {
+   "value": 218,
+   "source": "seeds"
+  },
+  "DIAL_VOL_0p5": {
+   "value": 306,
+   "source": "mean of 3 seeds"
+  },
+  "DIAL_VOL_0p5_MIN": {
+   "value": 272,
+   "source": "seeds"
+  },
+  "DIAL_VOL_0p5_MAX": {
+   "value": 359,
+   "source": "seeds"
+  },
+  "DIAL_VOL_1p5": {
+   "value": 648,
+   "source": "mean of 3 seeds"
+  },
+  "DIAL_VOL_1p5_MIN": {
+   "value": 549,
+   "source": "seeds"
+  },
+  "DIAL_VOL_1p5_MAX": {
+   "value": 727,
+   "source": "seeds"
+  },
+  "DIAL_VOL_2": {
+   "value": 683,
+   "source": "mean of 3 seeds"
+  },
+  "DIAL_VOL_2_MIN": {
+   "value": 594,
+   "source": "seeds"
+  },
+  "DIAL_VOL_2_MAX": {
+   "value": 846,
+   "source": "seeds"
+  },
+  "DIAL_SPEED_40": {
+   "value": 273,
+   "source": "mean of 3 seeds"
+  },
+  "DIAL_SPEED_40_MIN": {
+   "value": 269,
+   "source": "seeds"
+  },
+  "DIAL_SPEED_40_MAX": {
+   "value": 277,
+   "source": "seeds"
+  },
+  "DIAL_SPEED_60": {
+   "value": 302,
+   "source": "mean of 3 seeds"
+  },
+  "DIAL_SPEED_60_MIN": {
+   "value": 274,
+   "source": "seeds"
+  },
+  "DIAL_SPEED_60_MAX": {
+   "value": 317,
+   "source": "seeds"
+  },
+  "DIAL_SPEED_80": {
+   "value": 345,
+   "source": "mean of 3 seeds"
+  },
+  "DIAL_SPEED_80_MIN": {
+   "value": 339,
+   "source": "seeds"
+  },
+  "DIAL_SPEED_80_MAX": {
+   "value": 354,
+   "source": "seeds"
+  },
+  "DIAL_SPEED_140": {
+   "value": 844,
+   "source": "mean of 3 seeds"
+  },
+  "DIAL_SPEED_140_MIN": {
+   "value": 826,
+   "source": "seeds"
+  },
+  "DIAL_SPEED_140_MAX": {
+   "value": 854,
+   "source": "seeds"
+  },
+  "DIAL_DEPTH_60": {
+   "value": 403,
+   "source": "mean of 3 seeds"
+  },
+  "DIAL_DEPTH_60_MIN": {
+   "value": 373,
+   "source": "seeds"
+  },
+  "DIAL_DEPTH_60_MAX": {
+   "value": 441,
+   "source": "seeds"
+  },
+  "DIAL_DEPTH_90": {
+   "value": 263,
+   "source": "mean of 3 seeds"
+  },
+  "DIAL_DEPTH_90_MIN": {
+   "value": 252,
+   "source": "seeds"
+  },
+  "DIAL_DEPTH_90_MAX": {
+   "value": 280,
+   "source": "seeds"
+  },
+  "DIAL_DEPTH_160": {
+   "value": 551,
+   "source": "mean of 3 seeds"
+  },
+  "DIAL_DEPTH_160_MIN": {
+   "value": 520,
+   "source": "seeds"
+  },
+  "DIAL_DEPTH_160_MAX": {
+   "value": 580,
+   "source": "seeds"
+  },
+  "DIAL_DEPTH_200": {
+   "value": 548,
+   "source": "mean of 3 seeds"
+  },
+  "DIAL_DEPTH_200_MIN": {
+   "value": 543,
+   "source": "seeds"
+  },
+  "DIAL_DEPTH_200_MAX": {
+   "value": 554,
+   "source": "seeds"
+  },
+  "DIAL_SLOPE_20": {
+   "value": 484,
+   "source": "mean of 3 seeds"
+  },
+  "DIAL_SLOPE_20_MIN": {
+   "value": 365,
+   "source": "seeds"
+  },
+  "DIAL_SLOPE_20_MAX": {
+   "value": 551,
+   "source": "seeds"
+  },
+  "DIAL_SLOPE_30": {
+   "value": 437,
+   "source": "mean of 3 seeds"
+  },
+  "DIAL_SLOPE_30_MIN": {
+   "value": 372,
+   "source": "seeds"
+  },
+  "DIAL_SLOPE_30_MAX": {
+   "value": 562,
+   "source": "seeds"
+  },
+  "DIAL_SLOPE_60": {
+   "value": 434,
+   "source": "mean of 3 seeds"
+  },
+  "DIAL_SLOPE_60_MIN": {
+   "value": 371,
+   "source": "seeds"
+  },
+  "DIAL_SLOPE_60_MAX": {
+   "value": 509,
+   "source": "seeds"
+  },
+  "DIAL_SLOPE_75": {
+   "value": 425,
+   "source": "mean of 3 seeds"
+  },
+  "DIAL_SLOPE_75_MIN": {
+   "value": 356,
+   "source": "seeds"
+  },
+  "DIAL_SLOPE_75_MAX": {
+   "value": 471,
+   "source": "seeds"
+  },
+  "WALL_BASE_S": {
+   "value": 71,
+   "source": "base_s1 wall time (s), Apple M4"
+  },
+  "WALL_DX1_S": {
+   "value": 353,
+   "source": "conv_dx1 wall time (s)"
+  },
+  "LABSLIDE_RUNUP": {
+   "value": 776,
+   "source": "lab's loose slide as built (134 m, 1.61 t/m3, 98,000 t/m), mean of seeds"
+  },
+  "LABSLIDE_A885": {
+   "value": 235,
+   "source": "same, amplitude at 885 m"
+  },
+  "LABSLIDE_MASS_T": {
+   "value": 97968,
+   "source": "t per m"
+  },
+  "DIAL_VOL_0p25_A885": {
+   "value": 77,
+   "source": "mean amplitude at 885 m, 3 seeds"
+  },
+  "DIAL_VOL_0p5_A885": {
+   "value": 109,
+   "source": "mean amplitude at 885 m, 3 seeds"
+  },
+  "DIAL_VOL_1p5_A885": {
+   "value": 196,
+   "source": "mean amplitude at 885 m, 3 seeds"
+  },
+  "DIAL_VOL_2_A885": {
+   "value": 196,
+   "source": "mean amplitude at 885 m, 3 seeds"
+  },
+  "DIAL_SPEED_40_A885": {
+   "value": 91,
+   "source": "mean amplitude at 885 m, 3 seeds"
+  },
+  "DIAL_SPEED_40_VPEAK": {
+   "value": 63.9,
+   "source": "peak mean slide speed while it enters the water (seed 1)"
+  },
+  "DIAL_SPEED_60_A885": {
+   "value": 105,
+   "source": "mean amplitude at 885 m, 3 seeds"
+  },
+  "DIAL_SPEED_60_VPEAK": {
+   "value": 76.3,
+   "source": "peak mean slide speed while it enters the water (seed 1)"
+  },
+  "DIAL_SPEED_80_A885": {
+   "value": 130,
+   "source": "mean amplitude at 885 m, 3 seeds"
+  },
+  "DIAL_SPEED_80_VPEAK": {
+   "value": 90.4,
+   "source": "peak mean slide speed while it enters the water (seed 1)"
+  },
+  "DIAL_SPEED_140_A885": {
+   "value": 179,
+   "source": "mean amplitude at 885 m, 3 seeds"
+  },
+  "DIAL_SPEED_140_VPEAK": {
+   "value": 142.9,
+   "source": "peak mean slide speed while it enters the water (seed 1)"
+  },
+  "DIAL_DEPTH_60_A885": {
+   "value": 166,
+   "source": "mean amplitude at 885 m, 3 seeds"
+  },
+  "DIAL_DEPTH_90_A885": {
+   "value": 131,
+   "source": "mean amplitude at 885 m, 3 seeds"
+  },
+  "DIAL_DEPTH_160_A885": {
+   "value": 162,
+   "source": "mean amplitude at 885 m, 3 seeds"
+  },
+  "DIAL_DEPTH_200_A885": {
+   "value": 170,
+   "source": "mean amplitude at 885 m, 3 seeds"
+  },
+  "DIAL_SLOPE_20_A885": {
+   "value": 157,
+   "source": "mean amplitude at 885 m, 3 seeds"
+  },
+  "DIAL_SLOPE_30_A885": {
+   "value": 162,
+   "source": "mean amplitude at 885 m, 3 seeds"
+  },
+  "DIAL_SLOPE_60_A885": {
+   "value": 161,
+   "source": "mean amplitude at 885 m, 3 seeds"
+  },
+  "DIAL_SLOPE_75_A885": {
+   "value": 164,
+   "source": "mean amplitude at 885 m, 3 seeds"
+  },
+  "RITTER_GATE": {
+   "value": 8.69,
+   "source": "MPM dam break depth at the gate, t = 12 s (m)"
+  },
+  "RITTER_GATE_EXACT": {
+   "value": 8.89,
+   "source": "4/9 h0"
+  },
+  "RITTER_FRONT_RATIO": {
+   "value": 0.775,
+   "source": "MPM front / 2 sqrt(g h0) t at t = 12 s"
+  },
+  "RITTER_L1": {
+   "value": 0.0351,
+   "source": "MPM vs Ritter L1"
+  },
+  "WAVE_SPEED": {
+   "value": 35.36,
+   "source": "MPM crest speed, 4 m x 400 m hump on 122 m water (m/s)"
+  },
+  "WAVE_SQRT_GH": {
+   "value": 34.6,
+   "source": "sqrt(9.81 x 122)"
+  },
+  "WAVE_RATIO": {
+   "value": 1.022,
+   "source": "MPM crest speed / sqrt(g h)"
+  },
+  "WAVE_RATIO_LINEAR": {
+   "value": 1.044,
+   "source": "MPM crest speed / exact linear theory for the same hump"
+  },
+  "WAVE_LIN_SPEED": {
+   "value": 33.88,
+   "source": "linear theory crest speed (m/s)"
+  },
+  "RESTART_OK": {
+   "value": true,
+   "source": "bit-identical restart"
+  },
+  "SWE_RITTER_L1": {
+   "value": 0.00104,
+   "source": "shallow water vs Ritter"
+  },
+  "SWE_WAVE_SPEED": {
+   "value": 31.25,
+   "source": ""
+  },
+  "SWE_SQRT_GH": {
+   "value": 31.32,
+   "source": ""
+  },
+  "PLAN_SPUR": {
+   "value": 151.2,
+   "source": "plan view max water level on land within 200 m (m)"
+  },
+  "PLAN_MUDSLIDE_CREEK": {
+   "value": 27.0,
+   "source": "plan view max water level on land within 200 m (m)"
+  },
+  "PLAN_CENOTAPH": {
+   "value": 9.8,
+   "source": "plan view max water level on land within 200 m (m)"
+  },
+  "PLAN_ENTRANCE": {
+   "value": 8.7,
+   "source": "plan view max water level on land within 200 m (m)"
+  },
+  "PLAN_MIDBAY_NORTH": {
+   "value": 9.6,
+   "source": "plan view max water level on land within 200 m (m)"
+  },
+  "PLAN_BOAT_ANCHORAGE": {
+   "value": 11.2,
+   "source": "plan view max water level on land within 200 m (m)"
+  },
+  "PLAN_T_ENTRANCE": {
+   "value": 331.32,
+   "source": "plan view: first > 1 m at the entrance (s)"
+  },
+  "PLAN_SPEED": {
+   "value": 34.1,
+   "source": "head to entrance distance / arrival (m/s)"
+  },
+  "PLAN_SLIDE_VOL": {
+   "value": 30.7,
+   "source": "slide volume laid into the plan (million m3)"
+  }
+ }
+}
