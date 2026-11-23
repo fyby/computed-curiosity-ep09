@@ -1,10 +1,10 @@
 {
- "commit": "4b8ba09",
+ "commit": "7d6b80e",
  "machine": "arm64",
  "system": "macOS-27.2-arm64-arm-64bit-Mach-O",
  "python": "3.14.3",
  "gpu": "Apple M4",
- "generated": "2026-11-23T04:24:44",
+ "generated": "2026-11-23T04:25:05",
  "base": {
   "shape": "lens",
   "Ls": 606.3,
