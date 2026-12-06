@@ -1,0 +1,13 @@
+fr 347 t_after_imp 11.533 cont 150 rocktop -29.7 rock_above_bed 92.3 rockcells 94 rockcontig_top -28 wtop 149.5
+fr 348 t_after_imp 11.567 cont 152 rocktop -30.3 rock_above_bed 91.7 rockcells 92 rockcontig_top -30 wtop 150.1
+fr 349 t_after_imp 11.600 cont 152 rocktop -30.4 rock_above_bed 91.6 rockcells 90 rockcontig_top -30 wtop 151.2
+fr 350 t_after_imp 11.633 cont 152 rocktop -32.1 rock_above_bed 89.9 rockcells 90 rockcontig_top -32 wtop 151.8
+fr 351 t_after_imp 11.667 cont -10 rocktop -32.2 rock_above_bed 89.8 rockcells 90 rockcontig_top -32 wtop 152.8
+fr 352 t_after_imp 11.700 cont -10 rocktop -34.1 rock_above_bed 87.9 rockcells 88 rockcontig_top -34 wtop 153.8
+fr 353 t_after_imp 11.733 cont 156 rocktop -34.2 rock_above_bed 87.8 rockcells 88 rockcontig_top -34 wtop 154.6
+fr 354 t_after_imp 11.767 cont -20 rocktop -36.2 rock_above_bed 85.8 rockcells 84 rockcontig_top -36 wtop 155.5
+fr 355 t_after_imp 11.800 cont -14 rocktop -36.7 rock_above_bed 85.3 rockcells 84 rockcontig_top -36 wtop 156.2
+fr 356 t_after_imp 11.833 cont -14 rocktop -38.5 rock_above_bed 83.5 rockcells 82 rockcontig_top -38 wtop 157.0
+fr 357 t_after_imp 11.867 cont -14 rocktop -37.7 rock_above_bed 84.3 rockcells 84 rockcontig_top -36 wtop 157.7
+fr 358 t_after_imp 11.900 cont -14 rocktop -37.7 rock_above_bed 84.3 rockcells 84 rockcontig_top -36 wtop 158.3
+fr 359 t_after_imp 11.933 cont -14 rocktop -39.2 rock_above_bed 82.8 rockcells 84 rockcontig_top -38 wtop 159.3
