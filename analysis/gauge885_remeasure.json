@@ -1,0 +1,530 @@
+{
+ "base_s1": {
+  "run": "base_s1_323",
+  "cont_max": 156.0,
+  "t_cont": 11.766666666666667,
+  "body_max": 176.0,
+  "t_body": 13.066666666666666,
+  "any_max": 175.38
+ },
+ "base_s2": {
+  "run": "base_s2_324",
+  "cont_max": 152.0,
+  "t_cont": 11.8,
+  "body_max": 170.0,
+  "t_body": 13.066666666666666,
+  "any_max": 169.32
+ },
+ "base_s3": {
+  "run": "base_s3_317",
+  "cont_max": 148.0,
+  "t_cont": 11.566666666666666,
+  "body_max": 170.0,
+  "t_body": 13.0,
+  "any_max": 169.74
+ },
+ "lab_s1": {
+  "run": "lab_s1_397",
+  "cont_max": 224.0,
+  "t_cont": 14.233333333333333,
+  "body_max": 378.0,
+  "t_body": 16.166666666666668,
+  "any_max": 378.36
+ },
+ "lab_s2": {
+  "run": "lab_s2_397",
+  "cont_max": 236.0,
+  "t_cont": 14.233333333333333,
+  "body_max": 270.0,
+  "t_body": 17.833333333333332,
+  "any_max": 286.14
+ },
+ "lab_s3": {
+  "run": "lab_s3_403",
+  "cont_max": 246.0,
+  "t_cont": 14.433333333333334,
+  "body_max": 292.0,
+  "t_body": 17.666666666666668,
+  "any_max": 360.48
+ },
+ "conv_dx4": {
+  "run": "conv_dx4_383",
+  "cont_max": 118.0,
+  "t_cont": 13.433333333333334,
+  "body_max": 118.0,
+  "t_body": 13.433333333333334,
+  "any_max": 117.95999999999998
+ },
+ "conv_c500": {
+  "run": "conv_c500_313",
+  "cont_max": 150.0,
+  "t_cont": 11.433333333333334,
+  "body_max": 178.0,
+  "t_body": 13.2,
+  "any_max": 176.51999999999998
+ },
+ "conv_c1000": {
+  "run": "conv_c1000_315",
+  "cont_max": 152.0,
+  "t_cont": 11.5,
+  "body_max": 176.0,
+  "t_body": 13.0,
+  "any_max": 175.8
+ },
+ "conv_drag0": {
+  "run": "conv_drag0_330",
+  "cont_max": 162.0,
+  "t_cont": 12.0,
+  "body_max": 176.0,
+  "t_body": 13.066666666666666,
+  "any_max": 309.35999999999996
+ },
+ "conv_drag002": {
+  "run": "conv_drag002_320",
+  "cont_max": 158.0,
+  "t_cont": 11.833333333333334,
+  "body_max": 176.0,
+  "t_body": 13.1,
+  "any_max": 175.26
+ },
+ "conv_drag02": {
+  "run": "conv_drag02_314",
+  "cont_max": 148.0,
+  "t_cont": 11.466666666666667,
+  "body_max": 176.0,
+  "t_body": 13.0,
+  "any_max": 175.74
+ },
+ "conv_rect": {
+  "run": "conv_rect_450",
+  "cont_max": 272.0,
+  "t_cont": 16.0,
+  "body_max": 382.0,
+  "t_body": 15.0,
+  "any_max": 380.81999999999994
+ },
+ "conv_smag": {
+  "run": "conv_smag_315",
+  "cont_max": 158.0,
+  "t_cont": 11.5,
+  "body_max": 188.0,
+  "t_body": 13.233333333333333,
+  "any_max": 186.83999999999997
+ },
+ "conv_manning": {
+  "run": "conv_manning_314",
+  "cont_max": 152.0,
+  "t_cont": 11.466666666666667,
+  "body_max": 182.0,
+  "t_body": 13.266666666666667,
+  "any_max": 180.77999999999997
+ },
+ "dial_depth_160": {
+  "run": "dial_depth_160_316",
+  "cont_max": 170.0,
+  "t_cont": 11.533333333333333,
+  "body_max": 196.0,
+  "t_body": 13.166666666666666,
+  "any_max": 195.21999999999997
+ },
+ "dial_depth_160_s2": {
+  "run": "dial_depth_160_s2_331",
+  "cont_max": 162.0,
+  "t_cont": 12.0,
+  "body_max": 170.0,
+  "t_body": 12.8,
+  "any_max": 169.59999999999997
+ },
+ "dial_depth_160_s3": {
+  "run": "dial_depth_160_s3_316",
+  "cont_max": 154.0,
+  "t_cont": 11.533333333333333,
+  "body_max": 172.0,
+  "t_body": 12.8,
+  "any_max": 171.76
+ },
+ "dial_depth_200": {
+  "run": "dial_depth_200_318",
+  "cont_max": 172.0,
+  "t_cont": 11.6,
+  "body_max": 198.0,
+  "t_body": 13.2,
+  "any_max": 197.94
+ },
+ "dial_depth_200_s2": {
+  "run": "dial_depth_200_s2_311",
+  "cont_max": 164.0,
+  "t_cont": 11.366666666666667,
+  "body_max": 196.0,
+  "t_body": 13.566666666666666,
+  "any_max": 194.09999999999997
+ },
+ "dial_depth_200_s3": {
+  "run": "dial_depth_200_s3_315",
+  "cont_max": 174.0,
+  "t_cont": 11.5,
+  "body_max": 204.0,
+  "t_body": 13.3,
+  "any_max": 203.27999999999997
+ },
+ "dial_depth_60": {
+  "run": "dial_depth_60_414",
+  "cont_max": -122.0,
+  "t_cont": 13.8,
+  "body_max": 164.0,
+  "t_body": 14.8,
+  "any_max": 162.92000000000002
+ },
+ "dial_depth_60_s2": {
+  "run": "dial_depth_60_s2_407",
+  "cont_max": -122.0,
+  "t_cont": 13.566666666666666,
+  "body_max": 164.0,
+  "t_body": 14.566666666666666,
+  "any_max": 162.5
+ },
+ "dial_depth_60_s3": {
+  "run": "dial_depth_60_s3_425",
+  "cont_max": -122.0,
+  "t_cont": 14.166666666666666,
+  "body_max": 170.0,
+  "t_body": 15.166666666666666,
+  "any_max": 168.01999999999998
+ },
+ "dial_depth_90": {
+  "run": "dial_depth_90_361",
+  "cont_max": -122.0,
+  "t_cont": 12.033333333333333,
+  "body_max": 120.0,
+  "t_body": 13.033333333333333,
+  "any_max": 119.72
+ },
+ "dial_depth_90_s2": {
+  "run": "dial_depth_90_s2_374",
+  "cont_max": -122.0,
+  "t_cont": 12.466666666666667,
+  "body_max": 146.0,
+  "t_body": 13.3,
+  "any_max": 145.15999999999997
+ },
+ "dial_depth_90_s3": {
+  "run": "dial_depth_90_s3_383",
+  "cont_max": -122.0,
+  "t_cont": 12.766666666666667,
+  "body_max": 128.0,
+  "t_body": 13.2,
+  "any_max": 127.21999999999997
+ },
+ "dial_slope_20": {
+  "run": "dial_slope_20_324",
+  "cont_max": 158.0,
+  "t_cont": 11.8,
+  "body_max": 178.0,
+  "t_body": 13.4,
+  "any_max": 176.27999999999997
+ },
+ "dial_slope_20_s2": {
+  "run": "dial_slope_20_s2_322",
+  "cont_max": 156.0,
+  "t_cont": 11.733333333333333,
+  "body_max": 176.0,
+  "t_body": 13.233333333333333,
+  "any_max": 174.71999999999997
+ },
+ "dial_slope_20_s3": {
+  "run": "dial_slope_20_s3_329",
+  "cont_max": 158.0,
+  "t_cont": 11.966666666666667,
+  "body_max": 174.0,
+  "t_body": 13.033333333333333,
+  "any_max": 173.57999999999998
+ },
+ "dial_slope_30": {
+  "run": "dial_slope_30_339",
+  "cont_max": 164.0,
+  "t_cont": 12.3,
+  "body_max": 174.0,
+  "t_body": 13.133333333333333,
+  "any_max": 173.15999999999997
+ },
+ "dial_slope_30_s2": {
+  "run": "dial_slope_30_s2_316",
+  "cont_max": 158.0,
+  "t_cont": 11.533333333333333,
+  "body_max": 182.0,
+  "t_body": 13.333333333333334,
+  "any_max": 180.06
+ },
+ "dial_slope_30_s3": {
+  "run": "dial_slope_30_s3_342",
+  "cont_max": 164.0,
+  "t_cont": 12.4,
+  "body_max": 170.0,
+  "t_body": 13.0,
+  "any_max": 169.68
+ },
+ "dial_slope_60": {
+  "run": "dial_slope_60_336",
+  "cont_max": 160.0,
+  "t_cont": 12.2,
+  "body_max": 172.0,
+  "t_body": 13.133333333333333,
+  "any_max": 171.77999999999997
+ },
+ "dial_slope_60_s2": {
+  "run": "dial_slope_60_s2_339",
+  "cont_max": 164.0,
+  "t_cont": 12.3,
+  "body_max": 172.0,
+  "t_body": 12.966666666666667,
+  "any_max": 171.83999999999997
+ },
+ "dial_slope_60_s3": {
+  "run": "dial_slope_60_s3_331",
+  "cont_max": 160.0,
+  "t_cont": 12.033333333333333,
+  "body_max": 176.0,
+  "t_body": 13.2,
+  "any_max": 175.62
+ },
+ "dial_slope_75": {
+  "run": "dial_slope_75_341",
+  "cont_max": 180.0,
+  "t_cont": 12.366666666666667,
+  "body_max": 190.0,
+  "t_body": 13.133333333333333,
+  "any_max": 189.71999999999997
+ },
+ "dial_slope_75_s2": {
+  "run": "dial_slope_75_s2_329",
+  "cont_max": 168.0,
+  "t_cont": 11.966666666666667,
+  "body_max": 188.0,
+  "t_body": 13.233333333333333,
+  "any_max": 187.5
+ },
+ "dial_slope_75_s3": {
+  "run": "dial_slope_75_s3_312",
+  "cont_max": 144.0,
+  "t_cont": 11.4,
+  "body_max": 170.0,
+  "t_body": 13.033333333333333,
+  "any_max": 169.26
+ },
+ "dial_speed_140": {
+  "run": "dial_speed_140_263",
+  "cont_max": 188.0,
+  "t_cont": 9.766666666666667,
+  "body_max": 264.0,
+  "t_body": 12.833333333333334,
+  "any_max": 262.2
+ },
+ "dial_speed_140_s2": {
+  "run": "dial_speed_140_s2_255",
+  "cont_max": 180.0,
+  "t_cont": 9.5,
+  "body_max": 274.0,
+  "t_body": 13.033333333333333,
+  "any_max": 272.21999999999997
+ },
+ "dial_speed_140_s3": {
+  "run": "dial_speed_140_s3_254",
+  "cont_max": 170.0,
+  "t_cont": 9.466666666666667,
+  "body_max": 262.0,
+  "t_body": 12.8,
+  "any_max": 260.82
+ },
+ "dial_speed_40": {
+  "run": "dial_speed_40_538",
+  "cont_max": 90.0,
+  "t_cont": 18.933333333333334,
+  "body_max": 90.0,
+  "t_body": 18.933333333333334,
+  "any_max": 88.85999999999999
+ },
+ "dial_speed_40_s2": {
+  "run": "dial_speed_40_s2_532",
+  "cont_max": 92.0,
+  "t_cont": 18.733333333333334,
+  "body_max": 92.0,
+  "t_body": 18.733333333333334,
+  "any_max": 91.44
+ },
+ "dial_speed_40_s3": {
+  "run": "dial_speed_40_s3_541",
+  "cont_max": 92.0,
+  "t_cont": 19.033333333333335,
+  "body_max": 92.0,
+  "t_body": 19.033333333333335,
+  "any_max": 90.95999999999998
+ },
+ "dial_speed_60": {
+  "run": "dial_speed_60_468",
+  "cont_max": 102.0,
+  "t_cont": 16.6,
+  "body_max": 102.0,
+  "t_body": 16.6,
+  "any_max": 100.98000000000002
+ },
+ "dial_speed_60_s2": {
+  "run": "dial_speed_60_s2_465",
+  "cont_max": 106.0,
+  "t_cont": 16.5,
+  "body_max": 106.0,
+  "t_body": 16.5,
+  "any_max": 104.69999999999999
+ },
+ "dial_speed_60_s3": {
+  "run": "dial_speed_60_s3_466",
+  "cont_max": 106.0,
+  "t_cont": 16.533333333333335,
+  "body_max": 106.0,
+  "t_body": 16.533333333333335,
+  "any_max": 105.53999999999996
+ },
+ "dial_speed_80": {
+  "run": "dial_speed_80_408",
+  "cont_max": 130.0,
+  "t_cont": 14.6,
+  "body_max": 130.0,
+  "t_body": 14.6,
+  "any_max": 129.53999999999996
+ },
+ "dial_speed_80_s2": {
+  "run": "dial_speed_80_s2_415",
+  "cont_max": 130.0,
+  "t_cont": 14.833333333333334,
+  "body_max": 130.0,
+  "t_body": 14.833333333333334,
+  "any_max": 128.09999999999997
+ },
+ "dial_speed_80_s3": {
+  "run": "dial_speed_80_s3_416",
+  "cont_max": 130.0,
+  "t_cont": 14.866666666666667,
+  "body_max": 130.0,
+  "t_body": 14.866666666666667,
+  "any_max": 128.15999999999997
+ },
+ "dial_vol_0.25": {
+  "run": "dial_vol_0.25_436",
+  "cont_max": 76.0,
+  "t_cont": 15.533333333333333,
+  "body_max": 76.0,
+  "t_body": 15.533333333333333,
+  "any_max": 75.53999999999999
+ },
+ "dial_vol_0.25_s2": {
+  "run": "dial_vol_0.25_s2_428",
+  "cont_max": 74.0,
+  "t_cont": 15.266666666666667,
+  "body_max": 74.0,
+  "t_body": 15.266666666666667,
+  "any_max": 73.62
+ },
+ "dial_vol_0.25_s3": {
+  "run": "dial_vol_0.25_s3_785",
+  "cont_max": 82.0,
+  "t_cont": 27.166666666666668,
+  "body_max": 94.0,
+  "t_body": 26.166666666666668,
+  "any_max": 93.35999999999999
+ },
+ "dial_vol_0.5": {
+  "run": "dial_vol_0.5_371",
+  "cont_max": 106.0,
+  "t_cont": 13.366666666666667,
+  "body_max": 106.0,
+  "t_body": 13.366666666666667,
+  "any_max": 105.06
+ },
+ "dial_vol_0.5_s2": {
+  "run": "dial_vol_0.5_s2_397",
+  "cont_max": 114.0,
+  "t_cont": 14.233333333333333,
+  "body_max": 114.0,
+  "t_body": 14.233333333333333,
+  "any_max": 112.80000000000001
+ },
+ "dial_vol_0.5_s3": {
+  "run": "dial_vol_0.5_s3_365",
+  "cont_max": 108.0,
+  "t_cont": 13.166666666666666,
+  "body_max": 108.0,
+  "t_body": 13.166666666666666,
+  "any_max": 107.09999999999997
+ },
+ "dial_vol_1.5": {
+  "run": "dial_vol_1.5_301",
+  "cont_max": 178.0,
+  "t_cont": 11.033333333333333,
+  "body_max": 224.0,
+  "t_body": 13.266666666666667,
+  "any_max": 222.77999999999997
+ },
+ "dial_vol_1.5_s2": {
+  "run": "dial_vol_1.5_s2_298",
+  "cont_max": 196.0,
+  "t_cont": 10.933333333333334,
+  "body_max": 256.0,
+  "t_body": 13.366666666666667,
+  "any_max": 255.06
+ },
+ "dial_vol_1.5_s3": {
+  "run": "dial_vol_1.5_s3_864",
+  "cont_max": 214.0,
+  "t_cont": 29.8,
+  "body_max": 216.0,
+  "t_body": 30.066666666666666,
+  "any_max": 241.07999999999998
+ },
+ "dial_vol_2": {
+  "run": "dial_vol_2_295",
+  "cont_max": 190.0,
+  "t_cont": 10.833333333333334,
+  "body_max": 250.0,
+  "t_body": 13.4,
+  "any_max": 249.83999999999997
+ },
+ "dial_vol_2_s2": {
+  "run": "dial_vol_2_s2_298",
+  "cont_max": 198.0,
+  "t_cont": 10.933333333333334,
+  "body_max": 260.0,
+  "t_body": 13.433333333333334,
+  "any_max": 259.91999999999996
+ },
+ "dial_vol_2_s3": {
+  "run": "dial_vol_2_s3_310",
+  "cont_max": 200.0,
+  "t_cont": 11.333333333333334,
+  "body_max": 238.0,
+  "t_body": 13.533333333333333,
+  "any_max": 236.45999999999998
+ },
+ "conv_dx1": {
+  "run": "conv_dx1_308",
+  "cont_max": 170.0,
+  "t_cont": 12.7,
+  "body_max": 172.0,
+  "t_body": 13.0,
+  "any_max": 171.18
+ },
+ "conv_smag_dx1": {
+  "run": "conv_smag_dx1_299",
+  "cont_max": 156.0,
+  "t_cont": 11.466666666666667,
+  "body_max": 182.0,
+  "t_body": 13.2,
+  "any_max": 180.36
+ },
+ "conv_manning_dx1": {
+  "run": "conv_manning_dx1_293",
+  "cont_max": 192.0,
+  "t_cont": 10.833333333333334,
+  "body_max": 248.0,
+  "t_body": 13.266666666666667,
+  "any_max": 246.35999999999996
+ }
+}

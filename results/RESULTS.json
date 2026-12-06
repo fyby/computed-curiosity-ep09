@@ -570,6 +570,56 @@
   "PLAN_SLIDE_VOL": {
    "value": 30.7,
    "source": "slide volume laid into the plan (million m3)"
+  },
+  "BASE_CREST885": {
+   "value": 172,
+   "source": "mean of 3 seeds; sim/analysis/gauge885_remeasure.py (film records; crest = highest dense water cell, fill >= 0.5, with >= 5 dense cells in the 16 m below; above still water)"
+  },
+  "BASE_CREST885_MIN": {
+   "value": 170.0,
+   "source": "seeds"
+  },
+  "BASE_CREST885_MAX": {
+   "value": 176.0,
+   "source": "seeds"
+  },
+  "BASE_CREST885_T": {
+   "value": 13.04,
+   "source": "s after impact, mean of seeds"
+  },
+  "LABSLIDE_CREST_MIN": {
+   "value": 270.0,
+   "source": "lab slide seeds; sim/analysis/gauge885_remeasure.py (film records; crest = highest dense water cell, fill >= 0.5, with >= 5 dense cells in the 16 m below; above still water)"
+  },
+  "LABSLIDE_CREST_MAX": {
+   "value": 378.0,
+   "source": "lab slide seeds (noisy splash)"
+  },
+  "GRID4_CREST885": {
+   "value": 118.0,
+   "source": "runs/conv_dx4; sim/analysis/gauge885_remeasure.py (film records; crest = highest dense water cell, fill >= 0.5, with >= 5 dense cells in the 16 m below; above still water)"
+  },
+  "GRID1_CREST885": {
+   "value": 172.0,
+   "source": "runs/conv_dx1; sim/analysis/gauge885_remeasure.py (film records; crest = highest dense water cell, fill >= 0.5, with >= 5 dense cells in the 16 m below; above still water)"
+  },
+  "DIAL_VOL_0p25_CREST885": {
+   "value": 81,
+   "source": "mean of 3 seeds; sim/analysis/gauge885_remeasure.py (film records; crest = highest dense water cell, fill >= 0.5, with >= 5 dense cells in the 16 m below; above still water)"
+  },
+  "DIAL_VOL_0p5_CREST885": {
+   "value": 109,
+   "source": "mean of 3 seeds; sim/analysis/gauge885_remeasure.py (film records; crest = highest dense water cell, fill >= 0.5, with >= 5 dense cells in the 16 m below; above still water)"
+  },
+  "DIAL_VOL_1p5_CREST885": {
+   "value": 232,
+   "source": "mean of 3 seeds; sim/analysis/gauge885_remeasure.py (film records; crest = highest dense water cell, fill >= 0.5, with >= 5 dense cells in the 16 m below; above still water)"
+  },
+  "DIAL_VOL_2_CREST885": {
+   "value": 249,
+   "source": "mean of 3 seeds; sim/analysis/gauge885_remeasure.py (film records; crest = highest dense water cell, fill >= 0.5, with >= 5 dense cells in the 16 m below; above still water)"
   }
- }
+ },
+ "notes": {},
+ "gauge_note": "A885 values are the engine gauge (top of the contiguous water+rock column standing on the bed, x = 885 m), read like the lab's capacitance wave gauge (Fritz et al. 2001). When an empty pocket opens under the water (~11.8 s) the free surface keeps rising: CREST885 values (re-measured 2026-12-06) give its peak."
 }

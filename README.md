@@ -11,8 +11,13 @@ The 1958 Lituya Bay rockslide and megatsunami (run-up 524 m), rebuilt as a compu
   view's slide as a moving bed (`plan.py`).
 
 ## What we found (in our model)
-- Wave amplitude at the lab's gauge (885 m from the slide shore): 152 m, mean of 3 runs (148-156); the lab measured 152 m.
-  This holds for the dense-rock slide; the lab's own looser slide, run in our model, gives about 230 m.
+- Wave at the lab's gauge position (885 m from the slide shore): 152 m at our gauge, mean of 3 runs (148-156); the lab's
+  capacitance wave gauge measured 152 m. Our gauge reads the water column standing on the floor (top of the contiguous
+  water + rock column). When an empty pocket opens under the water (~11.8 s; the model has no air) the free surface keeps rising:
+  it peaks at about 170 m (170-176 m in the 3 runs, ~13 s). Re-measurement: `analysis/gauge885_remeasure.py`,
+  `analysis/gauge885_batch.sh`, results `analysis/gauge885_remeasure.json` (CREST885 values in RESULTS.json).
+- This holds for the dense-rock slide; the lab's own looser slide, run in our model, gives a much taller wave
+  (gauge 224-246 m, free-surface crest 270-378 m, 3 runs).
 - Run-up on the far slope: 444 m on the 2 m grid (410-487), but NOT grid-converged: 322 / 444 / 793 m on 4 / 2 / 1 m grids.
   The trimline is 524 m and the lab measured 526 m. Treat our run-up as a range, not a number.
 - All numbers: `results/RESULTS.json` (each value names its source), `results/RESULTS.md`, `results/stages/*.json`.
